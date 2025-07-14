@@ -3,8 +3,16 @@
 ## 👥 Участники
 - Виктория Дашиева
 
-## ⚙️ Стек
-- Spring Boot, PostgreSQL, Telegram Bot, Swagger
+## Описание 
+StarBank - сервис для персональных рекомендаций по продуктам банка на основе их транзакционной активности. Рекомендации могут быть получены через API или Telegram Bot.
 
-## 📌 Суть проекта
-Рекомендательная система, предлагающая персональные банковские продукты пользователям.
+## ⚙️ Стек
+- Spring Boot
+- Spring Data JPA
+- PostgreSQL
+- Caffeine Cache
+- Telegram Bot
+- Swagger (OpenAPI)
+- Maven
+- GitHub Projects
+
