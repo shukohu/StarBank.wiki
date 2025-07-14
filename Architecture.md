@@ -11,6 +11,7 @@
 - Swagger сгенерирован через Springdoc
 
 <img width="352" height="400" alt="activity" src="https://github.com/user-attachments/assets/abd895ed-d405-4d77-b9c3-f27c303c421b" />
+
 Описывает:  
 1. Получение запроса  
 2. Проверка кеша  
