@@ -23,5 +23,4 @@
 - Пользователь (получает рекомендации)
 - Внешняя система мониторинга (сбрасывает кеш, получает информацию)
 <img width="868" height="204" alt="use case" src="https://github.com/user-attachments/assets/8eb11e9b-ad28-4727-a7e6-110aba8f044f" />
-<img width="1325" height="277" alt="dia" src="https://github.com/user-attachments/assets/8d64b581-ef98-4fb9-b01f-4614ba2c27ae" />
-<img width="352" height="400" alt="activity" src="https://github.com/user-attachments/assets/e1cacda2-d348-479b-a11d-e98da6f04426" />
+
