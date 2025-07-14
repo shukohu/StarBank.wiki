@@ -18,4 +18,13 @@
 Выполните следующую команду в корне проекта:
 
 ```bash
-./mvnw clean package                       
+./mvnw clean package             
+
+
+java -jar target/star-bank-0.0.1-SNAPSHOT.jar
+
+
+SPRING_DATASOURCE_URL=jdbc:postgresql://localhost:5432/starbank
+SPRING_DATASOURCE_USERNAME=postgres
+SPRING_DATASOURCE_PASSWORD=your_password
+TELEGRAM_BOT_TOKEN=your_bot_token          
